@@ -1,6 +1,6 @@
 context:
   name: arti
-  version: "2.8.0"
+  version: "2.9.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://gitlab.torproject.org/tpo/core/${{ name }}/-/archive/${{ name }}-v${{ version }}/${{ name }}-${{ name }}-v${{ version }}.tar.gz
-  sha256: 727835c183754e557f0343cda4c43a3056dcb7cce49d067a9ef7ea73823f5642
+  sha256: 57e1cf074f96329ba610906d83cfa954455c4324d11d796e2df9db3bd3548989
 
 build:
   script:
